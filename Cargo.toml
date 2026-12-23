@@ -10,7 +10,7 @@ prost = "0.14.6"
 tonic-prost = "0.14.10"
 tokio = { version = "1.54.2", features = ["full"] }
 thiserror = "2.0.21"
-tracing = "0.1.44"
+tracing = "0.1.45"
 serde = { version = "1.0.230", features = ["derive"] }
 schemars = "1.2.3"
 kube = { version = "5.3.0", features = ["runtime", "derive"] }
